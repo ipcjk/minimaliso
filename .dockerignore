@@ -1,0 +1,4 @@
+dist/
+keys/
+.git/
+.DS_Store

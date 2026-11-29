@@ -1,0 +1,10 @@
+--- a/mkimg.base.sh
++++ b/mkimg.base.sh
+@@ -16,6 +16,7 @@ build_kernel() {
+ 		--repositories-file "$APKROOT/etc/apk/repositories" \
+ 		"$DESTDIR" \
+ 		|| return 1
++	rm -f "$DESTDIR"/boot/System.map-* "$DESTDIR"/boot/config-*
+ 	for _add in $boot_addons; do
+ 		apk fetch --root "$APKROOT" --quiet --stdout $_add | tar -C "${DESTDIR}" -zx boot/
+ 	done
