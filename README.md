@@ -1,5 +1,7 @@
 # Kleine Rescue-ISO für KVM und Bare Metal
 
+[English documentation](README.en.md)
+
 Dieses Projekt baut eine Alpine-basierte x86_64-ISO mit BIOS- und UEFI-Start,
 BusyBox, `ip`, `mdadm`, LVM, LUKS, ext4, XFS, Btrfs, FAT/VFAT und exFAT. Der `linux-lts`
 Kernel wird mit einem gezielt verkleinerten Modulabbild verwendet. Storage-,
@@ -21,7 +23,7 @@ statische Adresse setzen.
 Optional können öffentliche SSH-Schlüssel als `keys/*.pub` hinterlegt werden.
 Der Build übernimmt sie in `/root/.ssh/authorized_keys`. Private Schlüssel
 bleiben auf dem eigenen Rechner. Die eigenen Dateien in `keys/` und die fertige
-ISO in `dist/` sind für eine spätere GitHub-Veröffentlichung ignoriert.
+ISO in `dist/` werden von Git ignoriert.
 
 ## Platzbedarf der ISO
 
